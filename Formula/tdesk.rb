@@ -1,28 +1,28 @@
 class Tdesk < Formula
   desc "Manage tickets, AI coding agents and code reviews from the terminal"
   homepage "https://github.com/abdds/homebrew-tap"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/abdds/homebrew-tap/releases/download/v0.2.0/tdesk_darwin_arm64.tar.gz"
-      sha256 "5dca8d61c015842ceecde52c3263e03fdf136a26eb428e0e6a5f09b2f1c00b74"
+      url "https://github.com/abdds/homebrew-tap/releases/download/v0.3.0/tdesk_darwin_arm64.tar.gz"
+      sha256 "91b877d259065509a7ec0341f88813865b6a461d078b5a9e67faa3753c8f3fae"
     end
     on_intel do
-      url "https://github.com/abdds/homebrew-tap/releases/download/v0.2.0/tdesk_darwin_amd64.tar.gz"
-      sha256 "fc5e85ba5343cbfcf2a9aa5bcc7bd67950d9f9ae2cf4484ba658d397aca9ce98"
+      url "https://github.com/abdds/homebrew-tap/releases/download/v0.3.0/tdesk_darwin_amd64.tar.gz"
+      sha256 "d4bfe49bd935864a80e7ba7cd0f3dbe296e7259c2087f1abb4ed28a5acddfe6f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/abdds/homebrew-tap/releases/download/v0.2.0/tdesk_linux_arm64.tar.gz"
-      sha256 "ae569be3c93824cc7d49095f3df20a5db1f1be9f95abfc7198c6da2babc9c1a9"
+      url "https://github.com/abdds/homebrew-tap/releases/download/v0.3.0/tdesk_linux_arm64.tar.gz"
+      sha256 "c3eb01512fba80028a6f8a895fa4425fc5aef3bd507611ae29918a6012418107"
     end
     on_intel do
-      url "https://github.com/abdds/homebrew-tap/releases/download/v0.2.0/tdesk_linux_amd64.tar.gz"
-      sha256 "f659765561b3929ebc04b90fdd0521e178240bfcb758e61c6a2d3b98d8820ba9"
+      url "https://github.com/abdds/homebrew-tap/releases/download/v0.3.0/tdesk_linux_amd64.tar.gz"
+      sha256 "5badc13f9c9e5ab3d2397a7f950c3e97bcf66415e78557b948aa947cde8dc5c7"
     end
   end
 
